@@ -1,0 +1,32 @@
+# Model weights & archives (use Kaggle datasets — see DATASETS.md)
+*.pth
+*.pt
+*.ckpt
+*.zip
+*.tar
+*.tar.gz
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python / OS
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets
+.env
+.env.*
+*.pem
+*kaggle.json*
+secrets/
+
+# Large local scratch
+artifacts/
+archive/
+
+# Word lock files
+~$*

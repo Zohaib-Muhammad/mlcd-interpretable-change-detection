@@ -1,0 +1,30 @@
+{
+  "dataset_root": "/kaggle/input/datasets/zohaibmcheema/macao-land-change-detection-mlcd-dataset/MacaoCD/MacaoCD",
+  "valid_pairs_total": 10199,
+  "valid_pairs_by_split": {
+    "test": 2000,
+    "train": 8199
+  },
+  "skipped_incomplete_samples": 1,
+  "all_same_size": true,
+  "global_pixels": {
+    "changed": 195889613,
+    "unchanged": 472512051,
+    "changed_ratio": 0.2930717015689536,
+    "unchanged_ratio": 0.7069282984310464
+  },
+  "raw_label_values": {
+    "0": {
+      "pixel_count": 472512051,
+      "pixel_ratio": 0.7069282984310464
+    },
+    "128": {
+      "pixel_count": 16527466,
+      "pixel_ratio": 0.024726847478345
+    },
+    "255": {
+      "pixel_count": 179362147,
+      "pixel_ratio": 0.2683448540906086
+    }
+  }
+}

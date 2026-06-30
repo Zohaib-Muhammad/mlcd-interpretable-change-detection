@@ -1,0 +1,5 @@
+variant,label,branch_mode,fusion_mode,params_m,train_epochs,train_gpu_hours,best_epoch,best_val_iou_train_threshold,best_val_iou,best_threshold,test_iou,test_f1,test_precision,test_recall,test_accuracy
+full_attention,Full model (attention fusion),both,attention,50.43,0,3.5,30,0.7743,0.7784,0.65,0.7422,0.852,0.8603,0.8439,0.9262
+concat_fusion,Concat fusion (no attention),both,concat,50.43,30,3.4,30,0.7714,0.7748,0.7,0.7394,0.8502,0.8691,0.8321,0.9261
+global_only,Swin branch only,global_only,attention,28.89,30,2.76,27,0.7692,0.7713,0.6,0.7278,0.8424,0.8622,0.8236,0.9224
+local_only,ResNet branch only,local_only,attention,22.54,30,1.68,25,0.7128,0.7231,0.7,0.6842,0.8125,0.8182,0.8069,0.9062

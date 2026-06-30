@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+title: "Interpretable Local–Global Feature Fusion for Coastal Land Change Detection on MLCD"
+message: "If you use this software, please cite our IEEE Access paper."
+authors:
+  - family-names: Muhammad
+    given-names: Zohaib
+    affiliation: "Government College University Faisalabad"
+  - family-names: Hanif
+    given-names: Muhammad Kashif
+    affiliation: "Government College University Faisalabad"
+repository-code: "https://github.com/Zohaib-Muhammad/mlcd-interpretable-change-detection"
+url: "https://github.com/Zohaib-Muhammad/mlcd-interpretable-change-detection"
+license: MIT
+keywords:
+  - remote sensing
+  - change detection
+  - MLCD
+  - interpretability
+preferred-citation:
+  type: article
+  title: "Interpretable Local–Global Feature Fusion for Coastal Land Change Detection on MLCD: Ablation Evidence and Geometry-Aware Error Analysis"
+  authors:
+    - family-names: Muhammad
+      given-names: Zohaib
+    - family-names: Hanif
+      given-names: Muhammad Kashif
+  journal: "IEEE Access"
+  year: 2026
+  notes: "Government College University Faisalabad; DOI to be added upon publication"
